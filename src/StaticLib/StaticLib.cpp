@@ -13,7 +13,6 @@ bool bubble_sort(item* begin, const item* end)
 	if (n <= 1)
 		return true;
 	for (size_t i = 0; i < n - 1; i++) {
-		bool swapped = false;
 		for (size_t j = 0; j < n - i - 1; j++) {
 			if (begin[j].key > begin[j + 1].key) {
 				item temp = begin[j];
